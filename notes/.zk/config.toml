@@ -1,0 +1,44 @@
+# zk notebook for notes/. Files are the store; this is index/CLI.
+# Emanote serves the same tree. See wiki/adr-pkb-stack.md.
+
+[note]
+language = "en"
+default-title = "untitled"
+filename = "{{slug title}}"
+extension = "md"
+template = "default.md"
+exclude = [
+    ".zk",
+]
+
+[group.wiki]
+paths = ["wiki"]
+
+[group.wiki.note]
+filename = "{{slug title}}"
+template = "wiki.md"
+
+[group.raw]
+paths = ["raw"]
+
+[group.raw.note]
+filename = "{{format-date now \"%Y-%m-%d\"}}-{{slug title}}"
+template = "raw.md"
+
+[format.markdown]
+# Filename only, so Emanote [[wikilinks]] resolve.
+link-format = "[[{{filename}}]]"
+link-drop-extension = true
+hashtags = true
+colon-tags = false
+multiword-tags = false
+
+[lsp.diagnostics]
+wiki-title = "hint"
+dead-link = "error"
+
+[alias]
+ls = "zk list --quiet $@"
+json = "zk list --quiet --format json $@"
+wiki = "zk list wiki --quiet $@"
+raw = "zk list raw --quiet $@"
