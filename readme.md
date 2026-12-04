@@ -1,5 +1,8 @@
 # org-agentic template
 
+Example repository demonstrating using plaintext files for organising tasks and notes.
+Emacs Org mode is used for task management, and Markdown is used for note-taking.
+
 A template for the org-agentic stack: an Org todo tree, agent instructions, a notes garden, and a sitrep recipe, in one repository.
 Clone it and read it; the sample data is fictional and small enough to hold in your head.
 
