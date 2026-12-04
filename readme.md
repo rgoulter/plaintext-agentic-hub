@@ -1,10 +1,9 @@
 # org-agentic template
 
-Example repository demonstrating using plaintext files for organising tasks and notes.
+This is a distilled example demonstrating the idea of using plaintext files for organising tasks and notes with an LLM agent.
 Emacs Org mode is used for task management, and Markdown is used for note-taking.
-
-A template for the org-agentic stack: an Org todo tree, agent instructions, a notes garden, and a sitrep recipe, in one repository.
-Clone it and read it; the sample data is fictional and small enough to hold in your head.
+Org keeps tasks as plain headings with TODO keywords, tags, and timestamps, so interactive Emacs and batch commands query and update the same files.
+zk indexes the Markdown notes for search and listing without owning the format, so the garden stays readable as plain files.
 
 ## The four pieces
 
