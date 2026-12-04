@@ -1,0 +1,14 @@
+#+TITLE: Wishlist
+#+OPTIONS: toc:nil num:nil
+
+Pre-shaped ideas: triaged, but not yet explored enough to become TODO items.
+One heading per idea, no TODO keywords, no =:ID:=, so this file stays off the agenda.
+When an idea shapes up, promote it with =todo-new-item= and delete the heading here.
+When it dies, just delete it.
+
+* Solar panel for the shed camera
+
+The camera runs on a USB cable through the shed window today.
+A small solar panel and battery would remove the cable.
+Open: panel size, and whether winter sun suffices.
+First raised 2026-01-13; not yet shaped.

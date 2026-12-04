@@ -1,0 +1,11 @@
+* DONE Research camera modules :birdcam:
+CLOSED: [2026-01-09 Fri 12:00]
+:PROPERTIES:
+:ID:       ccb3e1e8-734e-4536-b021-19a1c3e309dc
+:CREATED:  [2026-01-08 Thu 09:00]
+:END:
+:NOTES:
+- [2026-01-09 Fri] Compared modules A and B on the bench; picked B for the wider lens. Moved here by git mv once the birdcam directory grew.
+:END:
+Background: two camera modules were on the shortlist, with no measurements for either.
+This task was to compare them and pick one for the shed.

@@ -1,0 +1,8 @@
+* NEXT Mount the birdcam on the shed wall :birdcam:
+:PROPERTIES:
+:ID:       7f8039eb-4c8b-41f3-8b41-62ba72ebfbb5
+:CREATED:  [2026-01-12 Mon 09:00]
+:END:
+Background: the camera still sits on the workbench, so no bird visits are recorded.
+Earlier a suction mount was tried, but it fell within a day, because the shed wall is rough-sawn timber.
+This task is to fix a wooden batten to the wall and screw the camera bracket to the batten.

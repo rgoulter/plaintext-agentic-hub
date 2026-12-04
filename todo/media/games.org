@@ -1,0 +1,12 @@
+#+TITLE: Games
+#+FILETAGS: :media:
+
+Many headings in one file (list that edits together).
+
+* To play
+
+** Sample game title
+
+* Playing
+
+* Played

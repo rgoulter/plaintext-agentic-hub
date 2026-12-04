@@ -1,0 +1,17 @@
+#+TITLE: Todo index
+
+Outline only. State lives in the item files.
+
+* Hobby projects
+
+- [[id:ea7d3503-0d6a-48bc-a98e-1e7d0ff34c86][Birdcam]]
+
+* Life and calendar
+
+- [[id:6c49ec74-b090-43de-8d9a-9c410bb9fbd6][Life admin]]
+- [[file:calendar/repeating.org][Repeating dates]]
+
+* Media
+
+- [[file:media/books.org][Books]]
+- [[file:media/games.org][Games]]

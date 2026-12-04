@@ -1,0 +1,7 @@
+* TODO Renew the library card :life:
+:PROPERTIES:
+:ID:       81ac49ce-fe67-4ea7-a793-783b5eec6923
+:CREATED:  [2026-01-13 Tue 09:00]
+:END:
+Background: the card expires at the end of the month.
+This task is to renew it at the front desk with proof of address.

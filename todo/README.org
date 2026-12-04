@@ -1,0 +1,131 @@
+#+TITLE: Todo working tree
+#+OPTIONS: toc:2 num:nil
+
+This directory is the live Org store. How to use Org as a todo store is
+[[https://github.com/rgoulter/org-todo-management][org-todo-management]] (online). This file is only the choices for /this/ tree.
+
+* Conventions
+
+- Layout: living items + inbox + archive; project directories under =projects/=
+- Extras: file-per-item, inbox, archive, overview files, =CREATED=
+- Keywords: =TODO NEXT WAIT | DONE CANCELLED=
+- Agenda files: =projects/=, =life/=, =calendar/=, =media/=, =index.org=
+  (not =inbox/=, not =archive/=, not this README)
+- Elisp: [[file:setup.el][setup.el]]
+
+* Layout
+
+#+BEGIN_SRC text
+todo/
+  inbox/                 unclassified capture
+  wishlist.org           pre-shaped ideas (off the agenda)
+  projects/<name>/       hobby-project tasks (file per item) + overview.org
+  life/                  personal admin tasks (appointments, errands)
+  calendar/repeating.org birthdays and other dated reminders
+  media/                 books and games (lists; many headings per file)
+  archive/               cold storage; git mv here, off the agenda
+  index.org              links to overviews
+  setup.el               batch Emacs
+#+END_SRC
+
+** File-per-item
+
+Default for project and life tasks: one =.org= file, first heading is the item,
+=:ID:= is canonical. Filename ={id}--{slug}.org=.
+
+Exceptions (many headings in one file, because they edit together):
+
+- =overview.org= and =index.org=
+- =calendar/repeating.org=
+- =media/books.org=, =media/games.org=
+- =wishlist.org= (top-level, or in a project directory): pre-shaped ideas.
+  Many headings in one file, because they shape together. See Wishlist.
+
+A handful of steps stay as checkboxes or child headings /in the item file/.
+A separate piece of work is a new file plus an =id:= link.
+
+** Inbox
+
+The human (and agents) land unclassified text here. Capture is cheap: drop a
+file or a whole directory. =(todo-capture)= is one path, not required for a
+dump. Filename ={YYYYMMDDTHHMMSS}--{slug}.org= (or that name as a
+directory). No TODO keyword, no =:ID:=, until classified. Any Org shape is
+fine; do not tidy to file-per-item or atomic notes while it is still raw.
+
+To promote: create the living item (often =todo-new-item=), durable
+knowledge into =notes/wiki/=, then =git mv= the inbox file to =archive/=,
+or delete it if the living item replaced the text.
+
+** Wishlist
+
+Ideas that are triaged but not yet shaped enough to be TODO items.
+Top-level =wishlist.org= holds cross-cutting ideas; a project directory
+may add its own =wishlist.org=. One heading per idea, no TODO keywords,
+no =:ID:=, so the file stays off the agenda.
+When an idea shapes up, promote it with =todo-new-item= and delete the
+heading here. When it dies, just delete it.
+
+** Archive
+
+=git mv= a done or dropped file into =archive/=. Leave newly =DONE= items in
+place until a sweep; do not treat archive as the done-state.
+
+* Keywords
+
+| Keyword | Meaning |
+|---------+---------|
+| TODO | Backlog |
+| NEXT | Chosen short list; agents work these |
+| WAIT | Blocked on someone or something else |
+| DONE | Finished; still living until archived |
+| CANCELLED | Dropped |
+
+Priority cookies =[#A]= =[#B]= =[#C]= are extra signal, not a substitute for NEXT.
+
+* Tags
+
+Org tags cannot contain hyphens. Project directories keep hyphens
+(=projects/birdcam/=); tags use underscores.
+
+Put one area tag on each item: =birdcam=, =life=, =media=.
+Add facet, machine, or repository tags only when the item makes the tie clear,
+and record them here when you do.
+
+* Background opening
+
+Every living item body, and every inbox entry that is more than a raw dump,
+ starts with a Background opening.
+The rule and its shape are in [[file:../AGENTS.md][AGENTS.md]] (Background opening).
+
+* What this tree is for
+
+Primary: hobby projects (see =projects/=).
+Also: appointments and errands (=life/=, =calendar/=), and light media lists.
+
+Not this tree:
+
+- Ephemeral scratch. Do not copy a daily "top of mind" list into Org.
+- Atomic knowledge notes. Those live in =notes/= (markdown, zk).
+  Task-adjacent handover still belongs on the Org heading.
+
+Handover notes belong on the item (=:NOTES:= / =todo-note=), checked in here.
+Do not keep a parallel TODO.md in a software project repository.
+
+* Batch Emacs
+
+From the repository root:
+
+#+BEGIN_SRC shell
+emacs --batch --load todo/setup.el --eval '(todo-help)'
+emacs --batch --load todo/setup.el --eval '(todo-inbox)'
+emacs --batch --load todo/setup.el --eval '(todo-next)'
+emacs --batch --load todo/setup.el --eval '(todo-print "+birdcam")'
+emacs --batch --load todo/setup.el --eval '(todo-print "TODO=\"WAIT\"")'
+emacs --batch --load todo/setup.el --eval '(todo-agenda)'
+emacs --batch --load todo/setup.el --eval '(todo-lint)'
+#+END_SRC
+
+Create / mutate through those helpers (or interactive Org) so drawers, IDs,
+and logging stay well-formed. =rg= is fine for a quick look.
+
+Interactive Emacs: =(load-file "todo/setup.el")= from the repository root.

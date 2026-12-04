@@ -1,0 +1,8 @@
+* WAIT [#B] Order the waterproof housing :birdcam:
+:PROPERTIES:
+:ID:       174c6f6e-e727-4cb2-9484-8648ac41b629
+:CREATED:  [2026-01-12 Mon 09:10]
+:END:
+Background: the camera is not weatherproof, so it cannot stay outside overnight.
+This task is to order the housing the bracket was sized for.
+It is blocked on the supplier shipment until the parcel arrives.

@@ -1,0 +1,8 @@
+* Shed wifi dead-spot note
+
+Rough lines from a phone note, 2026-01-14. Raw capture: no TODO keyword, no ID.
+Classify later with todo-new-item, or leave it until it matters.
+
+- camera preview stalls when the shed door is shut
+- maybe the repeater in the kitchen is too far
+- try moving it to the back window first

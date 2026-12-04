@@ -1,0 +1,13 @@
+#+TITLE: Repeating dates
+
+Many headings in one file. Use an active timestamp; yearly events get a
+repeater (=+1y=). No TODO keyword on a pure date.
+
+Appointments that need doing are tasks under [[file:../life/][life/]].
+
+* Birthdays
+
+** Sample birthday
+<2026-03-04 Wed +1y>
+
+* Yearly

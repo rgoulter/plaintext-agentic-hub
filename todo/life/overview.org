@@ -1,0 +1,9 @@
+#+TITLE: Life admin
+
+* Life admin :life:
+:PROPERTIES:
+:ID:       6c49ec74-b090-43de-8d9a-9c410bb9fbd6
+:CREATED:  [2026-01-10 Sat 09:00]
+:END:
+
+Personal admin tasks. Sibling files in this directory are the living tasks.

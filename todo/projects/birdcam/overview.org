@@ -1,0 +1,12 @@
+#+TITLE: Birdcam
+
+* Birdcam :birdcam:
+:PROPERTIES:
+:ID:       ea7d3503-0d6a-48bc-a98e-1e7d0ff34c86
+:CREATED:  [2026-01-10 Sat 09:00]
+:END:
+
+A fictional hobby project: a camera on the shed that photographs visiting birds.
+
+Sibling files in this directory are the living tasks. Prioritise by moving
+a task to NEXT.
